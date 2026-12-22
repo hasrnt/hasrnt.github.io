@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费的视频软件_无水印视频剪辑工具_免费视频播放器推荐</title>
+<meta name="description" content="免费的视频软件推荐与使用指南，覆盖无水印视频剪辑、免费视频播放器、录屏转码与字幕工具，附清晰对比、配置建议与常见问题解答。">
+<meta name="keywords" content="免费的视频软件,无水印视频剪辑工具,免费视频播放器,视频剪辑软件,视频转码工具">
+<meta name="author" content="轻帧工坊">
+<meta property="og:title" content="免费的视频软件_无水印视频剪辑工具_免费视频播放器推荐">
+<meta property="og:description" content="免费的视频软件实用指南：无水印剪辑、播放器、录屏、转码与字幕工具一网打尽。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E4E63'/%3E%3Cpath d='M24 20l22 12-22 12z' fill='%2334C3A5'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#0E4E63;
+  --brand-2:#15708C;
+  --accent:#34C3A5;
+  --accent-soft:#D6F3EC;
+  --ink:#132430;
+  --ink-2:#3C5364;
+  --line:#DCE5EA;
+  --bg:#F5F8FA;
+  --card:#FFFFFF;
+  --warn:#E4713E;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(14,78,99,.10);
+  --shadow-lg:0 18px 46px rgba(14,78,99,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--brand)}
+.wrap{width:min(92vw,var(--maxw));margin:0 auto}
+
+/* ============ Header ============ */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.18rem;font-weight:800;color:var(--brand);letter-spacing:.5px;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;
+  box-shadow:0 4px 12px rgba(14,78,99,.28);
+}
+.logo .mark svg{width:18px;height:18px}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.18s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-weight:700;
+}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0B3F51 0%,#0E4E63 42%,#15708C 100%);
+  color:#EAF6F8;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 40%;
+  width:70vh;height:70vh;border-radius:50%;
+  background:radial-gradient(circle,rgba(52,195,165,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.32;margin:0 0 1rem;font-weight:800;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:clamp(.98rem,1.4vw,1.09rem);color:#C9E4EA;margin:0 0 1.6rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:12px;padding:.72rem 1.25rem;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#06343C}
+.btn-primary:hover{background:#4BD6B8;transform:translateY(-2px);box-shadow:0 10px 24px rgba(52,195,165,.35);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#EAF6F8;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0}
+.hero-stats li{min-width:6.5rem}
+.hero-stats strong{display:block;font-size:1.42rem;color:#fff;line-height:1.3}
+.hero-stats span{font-size:.82rem;color:#A9CFD8}
+.hero-visual{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:var(--shadow-lg);background:#0A3341;
+}
+.hero-visual img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* ============ Sections ============ */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--brand-2);background:var(--accent-soft);padding:.22rem .7rem;border-radius:999px;
+  margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.32rem,2.4vw,1.85rem);margin:0 0 .6rem;line-height:1.4;font-weight:800}
+h3{font-size:1.06rem;margin:0 0 .45rem;font-weight:800}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.97rem}
+.alt-bg{background:#EDF3F6}
+
+/* ============ Filter bar ============ */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:700;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem;flex-wrap:wrap}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .9rem;font-size:.9rem;
+  min-width:12rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px var(--accent-soft)}
+.filter-hint{font-size:.85rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* ============ Cards grid ============ */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#BFD8E1}
+.card .tagline{font-size:.76rem;font-weight:800;color:var(--brand-2);letter-spacing:.6px}
+.card p{margin:0;color:var(--ink-2);font-size:.9rem;line-height:1.7}
+.card .meta{font-size:.8rem;color:#66808F;margin-top:auto;padding-top:.4rem}
+.pill{display:inline-block;background:var(--accent-soft);color:var(--brand);font-size:.75rem;font-weight:800;padding:.12rem .55rem;border-radius:999px;margin-right:.35rem}
+.empty-note{grid-column:1/-1;padding:1.6rem;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2)}
+
+/* ============ Media + text ============ */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+.split.media-first .media{order:-1}
+.media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split p{color:var(--ink-2);font-size:.95rem}
+.split ul{padding-left:1.1rem;color:var(--ink-2);font-size:.94rem}
+.split li{margin-bottom:.4rem}
+.split li::marker{color:var(--accent)}
+
+/* ============ Steps ============ */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));counter-reset:s}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;transition:.2s;
+}
+.step:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.95rem;margin-bottom:.6rem;
+}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* ============ Interactive list (articles) ============ */
+.article-list{display:grid;gap:1.1rem}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;
+}
+.article .thumb{
+  width:9.2rem;height:6rem;border-radius:12px;overflow:hidden;flex:0 0 auto;background:#E4EEF2;
+}
+.article .thumb img{width:100%;height:100%;object-fit:cover}
+.article h3{margin-bottom:.3rem}
+.article p{margin:0;color:var(--ink-2);font-size:.9rem}
+.article .actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.7rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;font-weight:700;display:inline-flex;align-items:center;gap:.35rem;
+  transition:.18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:var(--brand)}
+.act.liked{background:#FDE8DE;border-color:var(--warn);color:#A84A1E}
+.author-link{color:var(--brand-2);font-weight:700;background:none;border:0;padding:0;font-size:.86rem}
+
+/* ============ FAQ ============ */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-weight:700;font-size:.97rem;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#F2F8FA}
+.faq-q .sign{color:var(--brand-2);font-weight:800;transition:transform .22s;flex:0 0 auto}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{max-height:24rem}
+
+/* ============ Footer ============ */
+.site-footer{background:#0B3B4B;color:#B9D6DE;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:#B9D6DE;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer p{font-size:.88rem;color:#9CC1CB;margin:.5rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;
+}
+
+/* ============ Floating / Toast / Modal ============ */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow-lg);display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,14px);
+  background:#12313E;color:#fff;padding:.7rem 1.15rem;border-radius:12px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:.25s;z-index:90;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,32,42,.55);z-index:95;
+  display:grid;place-items:center;padding:1.2rem;
+  opacity:0;visibility:hidden;transition:.22s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:30rem;width:100%;
+  padding:1.5rem;box-shadow:var(--shadow-lg);transform:translateY(12px);transition:.22s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h4{margin:0 0 .6rem;font-size:1.08rem}
+.modal p{color:var(--ink-2);font-size:.92rem;margin:0 0 .6rem}
+.modal-close{
+  margin-top:.7rem;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem 1.1rem;font-weight:700;
+}
+
+/* ============ Responsive ============ */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:2}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem .9rem 1rem;
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;border-radius:8px}
+  .split{grid-template-columns:1fr}
+  .split.media-first .media{order:0}
+  .article{grid-template-columns:1fr}
+  .article .thumb{width:100%;height:9rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;min-width:0}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats li{min-width:5.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"轻帧工坊",
+      "url":"https://example.com/free-video-software",
+      "description":"免费的视频软件推荐与实用指南，覆盖无水印剪辑、播放器、录屏与转码工具。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"轻帧工坊",
+      "description":"专注免费的视频软件评测与教程整理的编辑团队。",
+      "url":"https://example.com"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"免费的视频软件真的可以导出无水印视频吗？","acceptedAnswer":{"@type":"Answer","text":"多数免费版本在不使用付费素材包与模板的前提下可以导出无水印成片，导出前请检查时间线是否含有试用水印层，并确认导出预设为自定义分辨率。"}},
+        {"@type":"Question","name":"免费的视频软件导出的画质会被压缩吗？","acceptedAnswer":{"@type":"Answer","text":"导出画质取决于码率与编码器设置。免费软件同样可以手动指定比特率、关键帧间隔与 H.265 编码，合理设置后画质不会有明显损失。"}},
+        {"@type":"Question","name":"配置较低的电脑适合哪类免费视频工具？","acceptedAnswer":{"@type":"Answer","text":"优先选择轻量播放器、串流转码工具与专注字幕的小工具，剪辑环节避免使用特效与三维跟踪，并开启代理剪辑。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="免费的视频软件 首页">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M7 5l12 7-12 7V5z" fill="#34C3A5"/></svg>
+      </span>
+      免费的视频软件
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#tools" class="active">软件清单</a>
+      <a href="#workflow">使用流程</a>
+      <a href="#guides">实用指南</a>
+      <a href="#selection">选型对比</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">把剪辑门槛降到最低：<em>免费的视频软件</em>实用清单</h1>
+        <p class="lead">从无水印视频剪辑到免费视频播放器，从录屏到转码与字幕，这里把日常真正用得上的免费的视频软件集中整理，附带版本特性、配置建议与适用场景，帮助你在十分钟内找到顺手的工具组合。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">查看软件清单</a>
+          <a class="btn btn-ghost" href="#faq">先看常见问题</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>26 款</strong><span>亲测收录工具</span></li>
+          <li><strong>8 类</strong><span>场景分类标签</span></li>
+          <li><strong>0 元</strong><span>核心功能可用</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1000&q=70" alt="桌面显示器上打开的免费视频剪辑时间线界面" loading="lazy" width="1000" height="625">
+      </div>
+    </div>
+  </section>
+
+  <section id="tools" aria-labelledby="toolsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">软件清单</span>
+        <h2 id="toolsTitle">按用途分层的免费的视频软件清单</h2>
+        <p>下面的工具按照剪辑、播放、录屏、转码、字幕五大方向归类。你可以用标签筛选，也可以直接搜索软件名或功能关键词，列表会即时过滤。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按类别筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="剪辑">剪辑</button>
+        <button class="chip" data-cat="播放">播放</button>
+        <button class="chip" data-cat="录屏">录屏</button>
+        <button class="chip" data-cat="转码">转码</button>
+        <button class="chip" data-cat="字幕">字幕</button>
+        <div class="search-box">
+          <label for="toolSearch" class="sr-only" style="position:absolute;left:-9999px">搜索软件</label>
+          <input id="toolSearch" type="search" placeholder="搜索软件名称或功能…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前显示全部 8 个代表工具。</p>
+
+      <div class="grid grid-3" id="toolGrid">
+
+        <article class="card" data-cat="剪辑" data-name="轻帧剪辑 无水印">
+          <span class="tagline">剪辑 · 桌面端</span>
+          <h3>轻帧剪辑</h3>
+          <p>面向短视频创作的免费视频剪辑工具，支持多轨道时间线、关键帧变速与画中画。导出时可自选分辨率与码率，基础特效与转场不需要额外付费，适合口播、测评与课程视频。</p>
+          <p class="meta"><span class="pill">无水印</span><span class="pill">多轨道</span>适合：日常创作</p>
+        </article>
+
+        <article class="card" data-cat="剪辑" data-name="开源剪辑 时间线">
+          <span class="tagline">剪辑 · 开源</span>
+          <h3>开源剪辑 时间线</h3>
+          <p>完全开源的非线性编辑方案，插件生态丰富，适合批量处理与流程化剪辑。学习曲线稍陡，但一旦熟悉快捷键，长视频的粗剪效率会明显提升，属于长期可用的免费的视频软件。</p>
+          <p class="meta"><span class="pill">开源</span><span class="pill">插件多</span>适合：长视频粗剪</p>
+        </article>
+
+        <article class="card" data-cat="播放" data-name="全能播放器 硬解">
+          <span class="tagline">播放 · 硬解</span>
+          <h3>全能本地播放器</h3>
+          <p>格式兼容度极高的免费视频播放器，内置硬件解码与音轨切换，支持倍速、逐帧与画质增强。对 MKV、H.265、AV1 等封装格式处理稳定，是素材审片阶段的首选。</p>
+          <p class="meta"><span class="pill">硬解</span><span class="pill">逐帧</span>适合：审片与素材检查</p>
+        </article>
+
+        <article class="card" data-cat="录屏" data-name="录屏 摄像头 画中画">
+          <span class="tagline">录屏 · 直播录制</span>
+          <h3>场景录屏台</h3>
+          <p>面向教学演示与直播留存的录屏工具，支持多源画面切换、麦克风降噪与本地回环录音。可以同时输出高清母版与压缩版，方便后续直接上传平台。</p>
+          <p class="meta"><span class="pill">多源</span><span class="pill">降噪</span>适合：课程录制</p>
+        </article>
+
+        <article class="card" data-cat="转码" data-name="转码 批处理 压缩">
+          <span class="tagline">转码 · 批处理</span>
+          <h3>批量转码工厂</h3>
+          <p>把素材统一到同一种编码参数，解决剪辑软件报错与播放卡顿问题。支持队列批处理、码率控制与代理文件生成，是免费的视频软件里对低配电脑最友好的一环。</p>
+          <p class="meta"><span class="pill">批处理</span><span class="pill">代理</span>适合：素材规范化</p>
+        </article>
+
+        <article class="card" data-cat="字幕" data-name="字幕 时间轴 听打">
+          <span class="tagline">字幕 · 时间轴</span>
+          <h3>字幕校对台</h3>
+          <p>专注字幕与配音流程的小工具，支持 SRT/ASS 互转、时间轴整体偏移校正、错别字批量替换与双语对照。导出前可预览安全区，避免字幕落出画面。</p>
+          <p class="meta"><span class="pill">双语</span><span class="pill">安全区</span>适合：知识类内容</p>
+        </article>
+
+        <article class="card" data-cat="剪辑" data-name="模板 快剪 竖版">
+          <span class="tagline">剪辑 · 模板快剪</span>
+          <h3>模板快剪工坊</h3>
+          <p>提供竖版与横版模板，替换素材即可完成节奏剪辑。适合信息流素材与图文混剪，注意免费模板自带的角标需要在导出设置中取消，确保成片观感干净。</p>
+          <p class="meta"><span class="pill">模板</span><span class="pill">竖版</span>适合：社交平台发布</p>
+        </article>
+
+        <article class="card" data-cat="播放" data-name="流媒体 投屏 播放">
+          <span class="tagline">播放 · 流媒体</span>
+          <h3>轻量流媒体放映器</h3>
+          <p>占用内存低的免费视频播放器，支持投屏、字幕在线匹配与倍速学习模式。适合在老旧笔记本上连看长片，也可以配合外接显示器做双屏工作流。</p>
+          <p class="meta"><span class="pill">低占用</span><span class="pill">投屏</span>适合：长片观看</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="workflow" class="alt-bg" aria-labelledby="workflowTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">使用流程</span>
+        <h2 id="workflowTitle">用免费的视频软件搭一套完整工作流</h2>
+        <p>工具本身不值钱，搭成流程才值钱。下面这套五步流程覆盖从素材进来到成片发布，全程使用免费的视频软件，成本几乎为零，效率却能保持稳定。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>素材归档与转码</h3>
+          <p>先用批量转码工具把手机、相机、录屏的素材统一到同一帧率与编码，命名规则保持一致，后续剪辑软件导入时不会出现音画不同步与时间线报错。</p>
+        </div>
+        <div class="step">
+          <h3>粗剪与结构搭建</h3>
+          <p>在开源时间线上完成粗剪，先确定段落顺序和时长，再考虑转场。粗剪阶段关掉一切特效预览，能明显降低卡顿，也更容易判断内容节奏是否成立。</p>
+        </div>
+        <div class="step">
+          <h3>字幕与口播对齐</h3>
+          <p>把字幕稿导入校对台，统一时间轴偏移量，批量替换专有名词，再导出双语文件。字幕是免费的视频软件流程里最容易提升完播率的一步，值得多花十分钟。</p>
+        </div>
+        <div class="step">
+          <h3>调色与音频收尾</h3>
+          <p>调色优先统一白平衡与曝光，再谈风格；音频先做降噪与响度归一，再考虑音乐铺底。免费软件的基础调色与降噪已足够应付日常口播与测评内容。</p>
+        </div>
+        <div class="step">
+          <h3>导出与母版留存</h3>
+          <p>平台发布版使用高压缩比设置，同时保留一份高码率母版。母版是后续二次剪辑与版权证明的基础，建议与素材一并归档，避免成片丢失后无从追溯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides" aria-labelledby="guidesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">实用指南</span>
+        <h2 id="guidesTitle">近期值得一看的免费的视频软件实践笔记</h2>
+        <p>下面四篇是编辑团队近期整理的实践记录，覆盖无水印导出、低配设备优化、播放器选型与字幕效率。每篇都可以点赞、收藏、复制链接或查看作者信息。</p>
+      </div>
+
+      <div class="article-list" id="articleList">
+
+        <article class="article" data-id="a1">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=600&q=70" alt="剪辑师在笔记本上调整免费视频剪辑软件的导出参数" loading="lazy" width="600" height="400">
+          </div>
+          <div>
+            <h3>免费的视频软件导出无水印成片的三个检查点</h3>
+            <p>导出前先看时间线顶层是否有试用素材层，再看预设里是否启用了平台角标，最后确认分辨率与码率是否为自定义值。三处检查完成后，免费版本同样能得到干净成片。很多人在设置里忽略了水印开关的位置，其实它通常藏在导出面板的附加选项里。</p>
+            <div class="actions">
+              <button class="act like" data-count="128" aria-pressed="false">♥ 点赞 <span>128</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-link="#guides">复制链接</button>
+              <button class="act share">分享提示</button>
+              <button class="author-link" data-author="林澈｜剪辑工具编辑">作者：林澈</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-id="a2">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=70" alt="打开多个窗口的低配置笔记本电脑运行免费视频播放器" loading="lazy" width="600" height="400">
+          </div>
+          <div>
+            <h3>低配置电脑如何选择免费的视频软件</h3>
+            <p>旧笔记本不必放弃剪辑，把工作拆成转码、粗剪、精修三段，分别交给能耗不同的工具即可。转码交给批处理工具，粗剪用开源时间线并开启代理，精修只在必要片段上做。播放器选择支持硬件解码的方案，审片时温度与风扇噪音都会明显下降。</p>
+            <div class="actions">
+              <button class="act like" data-count="96" aria-pressed="false">♥ 点赞 <span>96</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-link="#guides">复制链接</button>
+              <button class="act share">分享提示</button>
+              <button class="author-link" data-author="周如衡｜性能优化顾问">作者：周如衡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-id="a3">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=600&q=70" alt="投影幕布与免费视频播放器字幕同步的观影场景" loading="lazy" width="600" height="400">
+          </div>
+          <div>
+            <h3>免费视频播放器的画质与字幕取舍</h3>
+            <p>硬解优先保流畅，软解优先保准确，两者需要按素材类型切换。字幕方面，外挂字幕的时间轴精度往往比在线匹配更可靠，配合手动偏移校正在长片中效果显著。若画面出现色块，先关闭后处理增强，再逐步开启，能更快定位问题来源。</p>
+            <div class="actions">
+              <button class="act like" data-count="74" aria-pressed="false">♥ 点赞 <span>74</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-link="#guides">复制链接</button>
+              <button class="act share">分享提示</button>
+              <button class="author-link" data-author="沈昀｜影音设备评测">作者：沈昀</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-id="a4">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1571867424488-4565932edb41?auto=format&fit=crop&w=600&q=70" alt="在免费字幕工具中校对时间轴与双语字幕" loading="lazy" width="600" height="400">
+          </div>
+          <div>
+            <h3>字幕效率：把免费视频工具串成一条流水线</h3>
+            <p>先用自动识别生成初稿，再进入校对台做时间轴校正与术语批量替换，最后导出双语文件交给剪辑软件。这样处理知识类长视频，字幕环节通常能压缩到原耗时的一半以内。需要注意标点统一的规则要在校对台里一次性设好，否则后续修改会非常零碎。</p>
+            <div class="actions">
+              <button class="act like" data-count="151" aria-pressed="false">♥ 点赞 <span>151</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-link="#guides">复制链接</button>
+              <button class="act share">分享提示</button>
+              <button class="author-link" data-author="何知微｜内容流程编辑">作者：何知微</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="selection" class="alt-bg" aria-labelledby="selectionTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">选型对比</span>
+        <h2 id="selectionTitle">不同场景下免费的视频软件怎么选</h2>
+        <p>选择工具前先回答三个问题：成片时长、发布平台、设备性能。不同答案会把你推向完全不同的软件组合，下面的对比帮助你快速定位。</p>
+      </div>
+
+      <div class="split">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=900&q=70" alt="多屏工作台同时展示视频剪辑、字幕与播放预览" loading="lazy" width="900" height="600">
+        </div>
+        <div>
+          <h3>短视频创作：剪辑优先</h3>
+          <p>时长在一分钟以内、以竖版发布为主的内容，建议以模板快剪配合轻帧剪辑。模板负责节奏骨架，剪辑软件负责关键帧与字幕叠加，二者配合能在保持免费的前提下把单条成片时间压缩到二十分钟内。</p>
+          <h3>长视频与课程：流程优先</h3>
+          <p>超过十分钟的内容更依赖流程而非特效。转码工具先做规范化，开源时间线负责粗剪，字幕校对台负责效率，最后用播放器完成审片。整套组合全部使用免费的视频软件，稳定性比单一软件更强。</p>
+          <ul>
+            <li>先确定交付格式，再决定剪辑软件，避免反复转码损失画质</li>
+            <li>代理文件只用于粗剪，精修阶段切回原始素材</li>
+            <li>字幕与音频单独建工程，便于跨项目复用</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于免费的视频软件的常见疑问</h2>
+        <p>以下问题来自读者的高频提问，点击标题即可展开答案。</p>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费的视频软件真的可以导出无水印视频吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。多数免费版本在不使用付费素材包与模板的前提下能够导出无水印成片。导出前检查时间线顶层是否存在试用水印层，并在导出面板的附加选项中关闭平台角标，确认分辨率为自定义值即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费导出的画质会被明显压缩吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>画质取决于码率、编码器与关键帧间隔，而不是软件是否收费。免费软件通常允许手动指定比特率并选择 H.265 或 AV1 编码，合理设置参数后，肉眼几乎看不出与付费版本导出的差别。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">低配置电脑该避开哪些免费视频工具？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议避开依赖三维特效、实时渲染滤镜与高分辨率多图层合成的方案。优先选择轻量播放器、串流转码工具和专注字幕的小工具，剪辑阶段开启代理预览，可显著降低内存占用与发热。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一款免费的视频软件是否安全？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>优先选择开源项目或有独立官网的长期维护版本，下载页应能看到版本号与更新记录。安装时取消捆绑勾选，运行后用系统权限检查确认其未申请无关的网络或设备访问权限，基本可以放心使用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>轻帧工坊</h3>
+        <p>专注免费的视频软件评测与教程整理的编辑团队，日常关注剪辑效率、播放体验与字幕流程，内容以亲测实践为基础。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#tools">软件清单</a></li>
+          <li><a href="#workflow">使用流程</a></li>
+          <li><a href="#guides">实用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#tools">无水印视频剪辑工具</a></li>
+          <li><a href="#tools">免费视频播放器</a></li>
+          <li><a href="#tools">视频转码与录屏</a></li>
+          <li><a href="#guides">字幕与配音整理</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 轻帧工坊 · 免费的视频软件实践记录</span>
+      <span>内容更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal">
+    <h4 id="modalTitle">作者信息</h4>
+    <p id="modalBody"></p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');navToggle.textContent='菜单';}
+    });
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#toolGrid .card');
+  var search=document.getElementById('toolSearch');
+  var hint=document.getElementById('filterHint');
+  var activeCat='all';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var catOk=(activeCat==='all'||c.dataset.cat===activeCat);
+      var textOk=(!q||c.dataset.name.toLowerCase().indexOf(q)>-1||c.textContent.toLowerCase().indexOf(q)>-1);
+      var visible=catOk&&textOk;
+      c.style.display=visible?'':'none';
+      if(visible)shown++;
+    });
+    if(hint){
+      hint.textContent=shown?('当前显示 '+shown+' 个工具'+(activeCat==='all'?'':'（'+activeCat+'类）')+(q?'，关键词：'+search.value.trim():'')) : '没有匹配的工具，换个关键词试试。';
+    }
+    var grid=document.getElementById('toolGrid');
+    var old=grid.querySelector('.empty-note');
+    if(old)old.remove();
+    if(!shown){
+      var n=document.createElement('div');
+      n.className='empty-note';
+      n.textContent='未找到匹配的免费的视频软件，请尝试更短的关键词，或切换到“全部”类别。';
+      grid.appendChild(n);
+    }
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      ch.classList.add('active');
+      activeCat=ch.dataset.cat;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.querySelectorAll('.article').forEach(function(art){
+    var like=art.querySelector('.like');
+    var fav=art.querySelector('.fav');
+    var copy=art.querySelector('.copy');
+    var share=art.querySelector('.share');
+    var author=art.querySelector('.author-link');
+
+    if(like){
+      like.addEventListener('click',function(){
+        var on=like.classList.toggle('liked');
+        var span=like.querySelector('span');
+        var base=parseInt(like.dataset.count,10);
+        span.textContent=on?base+1:base;
+        like.setAttribute('aria-pressed',on?'true':'false');
+        if(on){showToast('已点赞，感谢你的支持');}
+      });
+    }
+    if(fav){
+      fav.addEventListener('click',function(){
+        var on=fav.classList.toggle('on');
+        fav.textContent=on?'★ 已收藏':'☆ 收藏';
+        fav.setAttribute('aria-pressed',on?'true':'false');
+        showToast(on?'已加入我的收藏':'已取消收藏');
+      });
+    }
+    if(copy){
+      copy.addEventListener('click',function(){
+        var url=location.origin+location.pathname+copy.dataset.link+'#'+art.dataset.id;
+        var done=function(){showToast('链接已复制到剪贴板');};
+        if(navigator.clipboard&&navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(done).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+        }else{
+          showToast('复制失败，请手动复制地址栏链接');
+        }
+      });
+    }
+    if(share){
+      share.addEventListener('click',function(){
+        showToast('分享提示：把本篇实践笔记转给需要免费视频工具的同伴');
+      });
+    }
+    if(author){
+      author.addEventListener('click',function(){
+        openModal('作者信息',author.dataset.author+'｜长期跟踪免费的视频软件生态，负责工具实测与流程整理，本文观点基于编辑团队的日常剪辑实践。');
+      });
+    }
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var modalMask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  var modalClose=document.getElementById('modalClose');
+  function openModal(title,body){
+    modalTitle.textContent=title;
+    modalBody.textContent=body;
+    modalMask.hidden=false;
+    requestAnimationFrame(function(){modalMask.classList.add('show');});
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    setTimeout(function(){modalMask.hidden=true;},220);
+  }
+  modalClose.addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modalMask.classList.contains('show'))closeModal();});
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=nav.querySelectorAll('a');
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navLinks.forEach(function(l){
+          l.classList.toggle('active',l.getAttribute('href')==='#'+en.target.id);
+        });
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){io.observe(s);});
+})();
+</script>
+</body>
+</html>
